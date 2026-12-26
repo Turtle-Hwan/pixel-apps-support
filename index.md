@@ -10,4 +10,4 @@ lang: ko
 - [스크린타임 농장 개인정보 처리방침](farm.html)
 - [스크린타임 농장 사용 시간 측정 시연](screen-time-service.mp4)
 
-[일반 문의](https://github.com/Turtle-Hwan/pixel-apps-support/issues)는 공개됩니다. 개인정보를 남기지 마세요.
+문의는 [support@turtlehwan.dev](mailto:support@turtlehwan.dev)로 보내 주세요.

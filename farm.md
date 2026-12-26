@@ -28,6 +28,6 @@ turtlehwan이 운영하는 Android 앱 스크린타임 농장(dev.turtlehwan.scr
 
 ## 문의 및 권리 행사
 
-사용자와 법정대리인은 운영자 turtlehwan에게 열람, 정정, 삭제 및 처리 정지에 관해 문의할 수 있습니다. [공개 문의 창구](https://github.com/Turtle-Hwan/pixel-apps-support/issues)에는 일반적인 질문만 작성해 주세요. 공개 글에 이름, 이메일, 나이, 화면 캡처나 앱 사용 기록 등 개인정보를 남기지 마세요. 개인 정보가 필요한 문의는 Google Play의 개발자 연락처를 이용해 주세요. 외부 문의 페이지에는 [GitHub 개인정보처리방침](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)이 적용됩니다.
+사용자와 법정대리인은 운영자 turtlehwan에게 [support@turtlehwan.dev](mailto:support@turtlehwan.dev)로 열람, 정정, 삭제 및 처리 정지에 관해 문의할 수 있습니다. 문의 답변에 필요한 이메일 주소와 문의 내용만 보내 주세요. 비밀번호, 나이, 앱 사용 기록이나 화면 캡처를 보내지 마세요.
 
 변경 사항은 이 페이지에 시행일과 함께 공개합니다.
